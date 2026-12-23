@@ -1,9 +1,9 @@
 cask "zimi" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.16.2"
-  sha256 arm:   "03b177fafb1509d19f1cf3fd790ac89c8a5e74922a14dff53930b4fb48536498",
-         intel: "f66e99195b93b5367802529f690a57a7aace0a8c8c4321c13cfff94fa706511d"
+  version "1.16.3"
+  sha256 arm:   "aa62a182e85d91c01bfde283a717b5e0069dfa7df5759ebf21f58bfc19be3377",
+         intel: "53a4b4609be323ac98b1ee492b29e0557ec47d2237439c6a7748969907104ad0"
 
   url "https://github.com/epheterson/Zimi/releases/download/v#{version}/Zimi-#{version}-mac-#{arch}.dmg"
   name "Zimi"
